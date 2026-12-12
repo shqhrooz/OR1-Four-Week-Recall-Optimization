@@ -134,20 +134,6 @@ Both implementations achieve the same minimum objective value of **69,861.25 mil
 
 The shift-based CPLEX analysis further identifies **40 optimal vertices**, demonstrating that the optimal solution is not unique.
 
-## Repository Structure
-
-```text
-.
-├── README.md
-├── reports/
-│   ├── Phase1_Report_FA.pdf
-│   └── Phase1_Report_EN.pdf
-├── models/
-│   ├── LINGO/
-│   └── CPLEX/
-└── results/
-```
-
 ## Team Members
 
 - **Shahrooz Khalili**
